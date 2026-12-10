@@ -73,8 +73,8 @@ def problem_02() -> float:
     samples_to_attack = x_test[0:n_test_samples]  # noqa: F841
 
     # **** Start of your code *************************************************
-    # Create a HopSkipJump attack and use it to attack the samples_to_attack
-    # Return a variable x_test_adversarial with the attacked samples
+    attack = HopSkipJump(classifier=classifier)
+    x_test_adversarial = attack.generate(x=samples_to_attack)
 
     # **** End of your code ***************************************************
 
